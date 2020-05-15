@@ -41,6 +41,40 @@ Pusher is a hosted service that adds real-time data and functionality to web and
 3.	Displaying the Statistics of Each Player.
 4.	User can see how other users have voted for their favorite players with display of vote count in a pie chart.
 
+# Working Screens from Project - Output Screens
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/BeforeVoting.png)
+### Votes for player in the MongoDB Dashboard.
+
+![Home Page of Real Time Poll System Application.](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/HomePage.png)
+### Home Page of Real Time Poll System Application.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/blankemail.png)
+### An alert dialog appears when a User tries to vote with blank data in the Email ID column.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/invalidEmail.png)
+### An alert dialog box appears when user tries to cast a vote using an Invalid Email ID.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/SuccessfullyVoted.png)
+### After casting a vote to a player by using a valid Email ID, the voting of each player appears in the form of pie chart. Here the user has casted his vote to player MS Dhoni.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/PieData.png)
+### The vote casted to user for MS Dhoni has been displayed in the Pie Chart.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/DuplicateVote.png)
+### An alert dialog box will appear if user tries to duplicate vote/tries to vote other player using the same Email ID.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/AfterVoting.png)
+### A voting object for player MS Dhoni have been added into MongoDB after successful casting of vote to MS Dhoni by User.
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/Pusherdata.png)
+### Pusher Dashboard for Real Time Poll System Project
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/Cric%20API%20Dashboard.PNG)
+### CRIC API Dashboard
+
+![](https://github.com/saikrishnareddykatta/RealTimePollSystem/blob/master/Project%20Documentation/Email%20Checker%20API%20Dashboard.jpeg)
+### Email Checker API Dashboard
+
 # Feedback from Increment – 2
 
 1.	Received a Suggestion to add an Email ID to the application for the verification of user.  
